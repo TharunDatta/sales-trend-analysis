@@ -3,7 +3,7 @@
 # **Business questions:** Which months generate the most and least revenue? Which categories contribute the most?
 # How concentrated is customer spending, and which actions could a manager test?
 #
-# **Data disclosure:** This is an explicitly simulated practice dataset, permitted by the official Project 3 guide.
+# **Data disclosure:** This is a reproducible synthetic dataset generated for this analysis.
 # The fictional store has seasonal demand, varied prices, repeat customers and category-specific demand.
 # It is not a claim about an actual retailer and contains no real customer details.
 
